@@ -14,7 +14,7 @@ A full-featured real estate web app built with Vue 3 + JSON Server.
 - ❤️ Save/favorite properties
 - 🗺 Google Maps integration
 - 💱 USD / RWF currency toggle
-- 📱 Fully responsive design
+-  Fully responsive design
 
 ## Run Locally
 
